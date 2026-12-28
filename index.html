@@ -1,97 +1,258 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f8f3">
-  <meta name="description" content="Portafolio de Alex Romero, físico en El Salvador. Investigación sobre aerosoles en el Ártico, teledetección, intereses personales y currículum.">
-  <title>Alex Romero · Física de la atmósfera</title>
+  <meta name="theme-color" content="#0d1017">
+  <meta name="description" content="Alexander Romero’s personal website. Arctic aerosol research, Physics MSc coursework and interests in weather and climate.">
+  <title>Alexander Romero's Website</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="work-carousel.js" defer></script>
 </head>
 <body id="inicio">
-  <a class="skip" href="#principal">Saltar al contenido</a>
+  <a class="skip" href="#principal">Skip to content</a>
   <header class="top">
     <div class="wrap bar">
-      <a class="brand" href="#inicio"><span class="emblem" aria-hidden="true"><i></i></span>Alex Romero</a>
-      <nav aria-label="Navegación principal">
-        <a href="#trabajos">Trabajos</a>
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#contacto">Contacto</a>
-        <a class="nav-cv" href="#cv">Mi CV <span aria-hidden="true">↓</span></a>
+      <a class="brand" href="#inicio"><span class="emblem" aria-hidden="true"><i></i></span>Alexander Romero's Website</a>
+      <nav aria-label="Main navigation">
+        <a href="#sobre-mi">About me</a>
+        <a href="#interests">Interests</a>
+        <a href="#trabajos">Selected work</a>
+        <a href="#cv">CVs</a>
+        <a href="#contac">Contact</a>
       </nav>
     </div>
   </header>
   <main id="principal">
     <div class="wrap">
-      <section class="hero" aria-labelledby="nombre">
+      <section class="hero" id="sobre-mi" aria-labelledby="nombre">
         <div class="intro">
-          <p class="label location"><span aria-hidden="true"></span>El Salvador</p>
-          <h1 id="nombre">Alex<br><em>Romero</em><b>.</b></h1>
-          <p class="lede">Soy físico. Estudio la atmósfera, desde los aerosoles del Ártico hasta el tiempo que observamos cada día en El Salvador.</p>
+          <h1 id="nombre">Alexander Romero</h1>
+          <p class="profession">Atmospheric Physics and Climate Professional</p>
+          <h2 class="label about-heading">About Me</h2>
+          <div class="hero-bio">
+            <p>I was born on April 4, 1999, in San Miguel, El Salvador. In secondary school, I received two scholarships: one from the U.S. Department of State to learn English and computing, and another from Universidad Gerardo Barrios to study university-level mathematics. Those experiences drew me to physics, where I could bring mathematics and computing together.</p>
+            <p>I earned my physics degree at the University of El Salvador and went on to complete an MSc in Physics at the University of Valladolid, specialising in atmospheric physics and climate. My experience spans scientific research and university teaching. Today, I work as an atmospheric and oceanographic technician at El Salvador’s Ministry of Environment and Natural Resources, using satellite imagery, radar and model forecasts to help issue short-term weather and ocean advisories.</p>
+            <p>Outside work, I enjoy playing football and chess, watching films, series and anime, travelling, and spending time with the people I love.</p>
+          </div>
           <div class="actions">
-            <a class="button" href="#trabajos">Explorar mis trabajos <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#sobre-mi">Más sobre mí <span aria-hidden="true">↗</span></a>
+            <a class="button" href="#trabajos">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#interests">What interests me <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <figure class="polar">
-          <img src="assets/ellesmere.webp" alt="Luz rosada del amanecer sobre las montañas cubiertas de nieve de la isla de Ellesmere." width="1700" height="1275" fetchpriority="high">
-          <figcaption>
-            <span><small>Ártico canadiense</small><strong>Isla de Ellesmere</strong></span>
-            <a href="https://images.nasa.gov/details/GSFC_20171208_Archive_e000122" aria-label="Fuente de la fotografía de Ellesmere, NASA y Nathan Kurtz">NASA / Nathan Kurtz ↗</a>
-          </figcaption>
-        </figure>
+        <ul class="about-collage" aria-label="Photos of Alexander at work and outside work" role="list">
+          <li class="about-portrait"><img src="assets/about/portrait.webp" alt="Portrait of Alexander Romero." fetchpriority="high"></li>
+          <li class="about-talk"><img src="assets/about/university-talk.webp" alt="Alexander speaking beside a slide about atmospheric aerosols."></li>
+          <li class="about-work"><img src="assets/about/at-work.webp" alt="Alexander working at a desk with two monitors."></li>
+          <li class="about-night"><img src="assets/about/waterfront-at-night.webp" alt="Alexander on a waterfront boardwalk at night."></li>
+          <li class="about-outdoors"><img src="assets/about/rocky-landscape.webp" alt="Alexander in a red shirt overlooking a rocky landscape."></li>
+          <li class="about-coast"><img src="assets/about/coastal-city.webp" alt="Alexander beside the water with a coastal city in the background."></li>
+        </ul>
+      </section>
+      <section class="interests" id="interests" aria-labelledby="interests-title">
+        <div class="split interest-intro">
+          <h2 id="interests-title">Interests</h2>
+          <div>
+            <p>I want to pursue a PhD in atmospheric science to explore how we can infer physical processes from what instruments measure. One question I’d like to investigate is how aerosol properties influence the amount of sunlight that reaches the surface.</p>
+            <p>After the PhD, I see myself working in research and development. I’d like to develop tools that combine ground measurements, satellite observations and atmospheric models, and use them to study environments as different as polar regions and major cities. Three areas connect what I want to study during a PhD with the work I’d like to do afterwards:</p>
+          </div>
+        </div>
+        <ul class="interest-list">
+          <li>
+            <figure>
+              <div class="interest-image photometer"><img src="assets/interests/arctic-photometer.webp" alt="An AERONET sun photometer against a snowy Arctic landscape in Greenland." width="960" height="876" loading="lazy"></div>
+              <figcaption><a href="https://www.earthdata.nasa.gov/news/blog/explore-new-aerosol-layers-nasa-worldview">Arctic sun photometer · NASA Earthdata ↗</a></figcaption>
+            </figure>
+            <h3>Atmospheric optics</h3>
+            <p>I want to understand how particles scatter and absorb sunlight, and how measurements at different wavelengths can tell us about their size and optical properties.</p>
+          </li>
+          <li>
+            <figure>
+              <div class="interest-image"><img src="assets/interests/landsat-9.webp" alt="Close view of the Landsat 9 satellite and its blue solar array above Earth." width="1280" height="720" loading="lazy"></div>
+              <figcaption><a href="https://svs.gsfc.nasa.gov/13259/">Landsat 9 in orbit · NASA SVS ↗</a></figcaption>
+            </figure>
+            <h3>Atmospheric remote sensing</h3>
+            <p>I’d like to use ground-based measurements to interpret satellite data and track how aerosol plumes move and evolve across a region.</p>
+          </li>
+          <li>
+            <figure>
+              <div class="interest-image workstation"><img src="assets/interests/forecast-workstation.webp" alt="Three monitors displaying forecast maps and radar data at a weather workstation." width="880" height="660" loading="lazy"></div>
+              <figcaption><a href="https://www.weather.gov/cp/AWIPSWorking">Forecast workstation · NOAA / NWS ↗</a></figcaption>
+            </figure>
+            <h3>Atmospheric modelling</h3>
+            <p>I want to test explanations for what we observe by comparing model output with measurements. For example, I’d like to see whether a model can reproduce the changes in surface irradiance during an aerosol episode.</p>
+          </li>
+        </ul>
       </section>
       <section id="trabajos" aria-labelledby="titulo-trabajos">
-        <div class="section-head"><h2 id="titulo-trabajos">Trabajos seleccionados</h2>
-          <a class="text-link" href="https://github.com/JeffersonRomero">Mi GitHub <span aria-hidden="true">↗</span></a>
+        <div class="section-head">
+          <h2 id="titulo-trabajos">Selected work</h2>
+          <a class="text-link" href="https://github.com/JeffersonRomero">GitHub <span aria-hidden="true">↗</span></a>
         </div>
         <div class="projects">
           <article>
-            <div class="project-cover satellite"><img loading="lazy" src="assets/svalbard.webp" width="899" height="850" alt="Vista satelital de la isla de Spitsbergen, en el archipiélago de Svalbard.">
-              <a class="credit" href="https://science.nasa.gov/photojournal/longyearbyen-svalbard-norway/">Svalbard · NASA / Terra ↗</a>
+            <div class="project-intro">
+              <p class="label">Master’s thesis · University of Valladolid</p>
+              <h3>Aerosol radiative effects in the European Arctic</h3>
+              <p class="project-summary">I combined sun photometry with radiative transfer modelling to study the shortwave effects of aerosols during five high-turbidity episodes at Ny-Ålesund, Svalbard.</p>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/JeffersonRomero/physics-msc-thesis">Data and code ↗</a>
+                <a class="text-link" href="https://github.com/JeffersonRomero/physics-msc-thesis/blob/main/Poster.pdf">Research poster ↗</a>
+              </div>
             </div>
-            <p class="label">Tesis de máster · Universidad de Valladolid</p>
-            <h3>Aerosoles en el Ártico europeo</h3>
-            <p>Utilicé mediciones de fotometría solar de Ny-Ålesund para estudiar cómo influyen los aerosoles en la radiación durante episodios de alta turbiedad.</p>
-            <div class="project-links"><a class="text-link" href="https://github.com/JeffersonRomero/Master_Thesis/blob/main/Poster.pdf">Ver póster en inglés ↗</a><a class="text-link" href="https://github.com/JeffersonRomero/Master_Thesis">Datos y código ↗</a></div>
+            <div class="work-carousel" data-carousel aria-label="Figures from the master’s thesis" role="group">
+              <div class="work-slide" data-slide>
+                <div class="slide-frame">
+                  <div class="slide-visual paired">
+                    <a href="assets/thesis/aerosol-properties.png"><img loading="lazy" src="assets/thesis/aerosol-properties.png" alt="Ångström exponent versus aerosol optical depth for the five episodes."></a>
+                    <a href="assets/thesis/aerosol-exponent.png"><img loading="lazy" src="assets/thesis/aerosol-exponent.png" alt="Optical depth at four wavelengths and the Ångström exponent grouped by event."></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Aerosol properties</h4>
+                    <p>Optical depth and the Ångström exponent show how aerosol loading and its spectral dependence vary across the five episodes.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="work-slide" data-slide hidden>
+                <div class="slide-frame">
+                  <div class="slide-visual paired">
+                    <a href="assets/thesis/single-scattering-albedo.png"><img loading="lazy" src="assets/thesis/single-scattering-albedo.png" alt="Single-scattering albedo for each aerosol episode."></a>
+                    <a href="assets/thesis/refractive-index.png"><img loading="lazy" src="assets/thesis/refractive-index.png" alt="Refractive index for each aerosol episode."></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Optical properties</h4>
+                    <p>Single-scattering albedo and the refractive index describe how particles scatter and absorb light.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="work-slide" data-slide hidden>
+                <div class="slide-frame">
+                  <div class="slide-visual paired">
+                    <a href="assets/thesis/particle-size.png"><img loading="lazy" src="assets/thesis/particle-size.png" alt="Aerosol optical depth versus particle volume concentration, with fine-mode and coarse-mode reference lines."></a>
+                    <a href="assets/thesis/volume-distribution.png"><img loading="lazy" src="assets/thesis/volume-distribution.png" alt="Particle volume size distributions for the five aerosol episodes."></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Microphysical properties</h4>
+                    <p>Particle volume and size distributions help distinguish fine and coarse aerosol modes.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="work-slide" data-slide hidden>
+                <div class="slide-frame">
+                  <div class="slide-visual paired">
+                    <a href="assets/thesis/surface-are.png"><img loading="lazy" src="assets/thesis/surface-are.png" alt="Shortwave aerosol radiative effect at the surface."><span>Surface</span></a>
+                    <a href="assets/thesis/toa-are.png"><img loading="lazy" src="assets/thesis/toa-are.png" alt="Shortwave aerosol radiative effect at the top of atmosphere."><span>Top of atmosphere</span></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Aerosol radiative effect (ARE)</h4>
+                    <p>The shortwave net flux difference between the simulations with and without aerosols, shown at the surface and top of atmosphere.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="work-slide" data-slide hidden>
+                <div class="slide-frame">
+                  <div class="slide-visual paired">
+                    <a href="assets/thesis/surface-afe.png"><img loading="lazy" src="assets/thesis/surface-afe.png" alt="Aerosol forcing efficiency at the surface."><span>Surface</span></a>
+                    <a href="assets/thesis/toa-afe.png"><img loading="lazy" src="assets/thesis/toa-afe.png" alt="Aerosol forcing efficiency at the top of atmosphere."><span>Top of atmosphere</span></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Aerosol forcing efficiency (AFE)</h4>
+                    <p>The shortwave radiative effect per unit of aerosol optical depth, compared at the surface and top of atmosphere.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </article>
           <article>
-            <a class="project-cover plot" href="https://github.com/JeffersonRomero/Remote_Sensing/blob/main/Tarea_AlexRomero.ipynb" aria-label="Ver el análisis de respuesta espectral en el cuaderno de Python">
-              <img loading="lazy" src="assets/respuesta-espectral.png" alt="Gráfica de la respuesta de un filtro infrarrojo alrededor de 11 micrómetros.">
-            </a>
-            <p class="label">Teledetección · Cuaderno de Python</p>
-            <h3>Qué mide un canal infrarrojo</h3>
-            <p>Analicé la respuesta de tres canales infrarrojos para calcular su longitud de onda central y su ancho de banda. El cuaderno reúne los cálculos y las gráficas.</p>
-            <a class="text-link" href="https://github.com/JeffersonRomero/Remote_Sensing/blob/main/Tarea_AlexRomero.ipynb">Explorar el cuaderno ↗</a>
+            <div class="project-intro">
+              <p class="label">Coursework · 15 assignments</p>
+              <h3>Physics MSc Coursework</h3>
+              <p class="project-summary">Notebooks from eight courses, including radiative transfer, infrared remote sensing, spectrometer calibration and an analysis of ENSO and climate in eastern El Salvador.</p>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/JeffersonRomero/physics-msc-coursework">Browse all assignments ↗</a>
+                <a class="text-link" data-current-assignment href="https://github.com/JeffersonRomero/physics-msc-coursework/tree/main/remote-sensing/infrared-channel-response">Explore remote sensing ↗</a>
+              </div>
+            </div>
+            <div class="work-carousel" data-carousel aria-label="Selected MSc assignments" role="group">
+              <div class="work-slide" data-slide data-assignment-url="https://github.com/JeffersonRomero/physics-msc-coursework/tree/main/remote-sensing/infrared-channel-response" data-assignment-label="Explore remote sensing ↗">
+                <div class="slide-frame">
+                  <div class="slide-visual">
+                    <a href="assets/respuesta-espectral.png"><img loading="lazy" src="assets/respuesta-espectral.png" alt="Spectral response of the 11 µm infrared channel, with its central wavelength marked in red."></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Remote sensing</h4>
+                    <p>I calculated infrared channel responses and used two brightness temperatures to estimate surface temperature in a split-window exercise.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="work-slide" data-slide hidden data-assignment-url="https://github.com/JeffersonRomero/physics-msc-coursework/tree/main/optical-methods/spectrometer-calibration" data-assignment-label="Explore optical methods ↗">
+                <div class="slide-frame">
+                  <div class="slide-visual">
+                    <a href="assets/spectrometer-calibration.png"><img loading="lazy" src="assets/spectrometer-calibration.png" alt="The measured calibration curve of the spectrometer across wavelengths."></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Optical methods</h4>
+                    <p>I used a calibrated reference lamp to measure a spectrometer’s response and estimate the spectral irradiance of a second lamp.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="work-slide" data-slide hidden data-assignment-url="https://github.com/JeffersonRomero/physics-msc-coursework/tree/main/radiative-transfer/03-alesund-diurnal-cycle" data-assignment-label="Explore radiative transfer ↗">
+                <div class="slide-frame">
+                  <div class="slide-visual">
+                    <a href="assets/irradiance-model-comparison.png"><img loading="lazy" src="assets/irradiance-model-comparison.png" alt="Global irradiance over the course of a day, as predicted by SSolarGOA and libRadtran."></a>
+                  </div>
+                  <div class="slide-caption">
+                    <h4>Radiative transfer</h4>
+                    <p>I compared the daily cycle of solar irradiance predicted by SSolarGOA and libRadtran for a case in Ålesund.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </article>
-        </div>
-      </section>
-    </div>
-    <div class="bio-band">
-      <section class="wrap split" id="sobre-mi" aria-labelledby="titulo-bio">
-        <h2 id="titulo-bio">Sobre mí</h2>
-        <div class="bio-copy">
-          <p class="opening">Me gusta mirar qué tiempo hace en otros países y entender por qué cambia tanto de un lugar a otro.</p>
-          <p>Me pregunto cómo se vive el clima en Siberia, en África central o en Colombia. Me llaman especialmente la atención los extremos: el frío del Ártico y la Antártida, y las megalópolis donde millones de personas comparten un mismo episodio de lluvia o calor.</p>
-          <p>Estudié Física en la Universidad de El Salvador, donde también fui docente, y cursé un máster en Valladolid. Hoy analizo imágenes de satélite, datos de radar y modelos en el Ministerio de Medio Ambiente y Recursos Naturales de El Salvador para emitir avisos y alertas.</p>
-          <h3>Fuera de la física</h3>
-          <p>También me gustan el ajedrez, el fútbol y el cine. Entre películas, series y anime, siempre hay algo que me apetece ver.</p>
         </div>
       </section>
     </div>
     <div class="wrap">
-      <section id="cv" class="split cv" aria-labelledby="titulo-cv">
-        <h2 id="titulo-cv">Currículum</h2>
-        <div class="cv-links"><a href="cv/CV_AlexRomero_ES.pdf" download>CV en español <span>PDF ↓</span></a>
-          <a href="cv/CV_AlexRomero_EN.pdf" download lang="en">CV in English <span>PDF ↓</span></a></div>
+      <section id="cv" class="cv" aria-labelledby="titulo-cv">
+        <h2 id="titulo-cv">CVs</h2>
+        <div class="cv-grid">
+          <article class="cv-card" aria-labelledby="cv-english">
+            <div class="cv-card-heading">
+              <h3 id="cv-english">English</h3>
+              <div class="cv-actions">
+                <a class="text-link" href="cv/CV_AlexRomero_EN.pdf" aria-label="Open the English CV as a PDF">Open PDF ↗</a>
+                <a class="text-link" href="cv/CV_AlexRomero_EN.pdf" download aria-label="Download the English CV">Download ↓</a>
+              </div>
+            </div>
+            <a class="cv-preview" href="cv/CV_AlexRomero_EN.pdf" aria-label="View the complete English CV">
+              <img loading="lazy" src="assets/cv/en.webp" alt="" width="866" height="1120">
+            </a>
+          </article>
+          <article class="cv-card" aria-labelledby="cv-spanish">
+            <div class="cv-card-heading">
+              <h3 id="cv-spanish">Spanish</h3>
+              <div class="cv-actions">
+                <a class="text-link" href="cv/CV_AlexRomero_ES.pdf" aria-label="Open the Spanish CV as a PDF">Open PDF ↗</a>
+                <a class="text-link" href="cv/CV_AlexRomero_ES.pdf" download aria-label="Download the Spanish CV">Download ↓</a>
+              </div>
+            </div>
+            <a class="cv-preview" href="cv/CV_AlexRomero_ES.pdf" aria-label="View the complete Spanish CV">
+              <img loading="lazy" src="assets/cv/es.webp" alt="" width="866" height="1120">
+            </a>
+          </article>
+        </div>
       </section>
     </div>
   </main>
-  <footer id="contacto"><div class="wrap split">
-    <h2>Contacto</h2><div><p>Si te interesa alguno de mis trabajos o quieres hablar de una colaboración, puedes escribirme.</p>
-      <a class="email" href="mailto:romerojefferson1999@gmail.com">romerojefferson1999@gmail.com ↗</a>
-      <div class="social"><a href="https://www.linkedin.com/in/jefferson-aromero/">LinkedIn ↗</a><a href="https://github.com/JeffersonRomero">GitHub ↗</a></div>
+  <footer id="contac">
+    <div class="wrap split">
+      <h2>Contact</h2>
+      <div>
+        <p>If you’d like to discuss my research or work together, feel free to get in touch.</p>
+        <a class="email" href="mailto:romerojefferson1999@gmail.com">romerojefferson1999@gmail.com ↗</a>
+        <div class="social"><a href="https://www.linkedin.com/in/jefferson-aromero/">LinkedIn ↗</a><a href="https://github.com/JeffersonRomero">GitHub ↗</a></div>
+      </div>
     </div>
-  </div></footer>
+  </footer>
 </body>
 </html>
