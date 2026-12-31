@@ -79,7 +79,7 @@ h1 { margin-bottom: .3em; font-size: clamp(1.55rem, 11.2cqi, 4.2rem); line-heigh
   grid-template-areas:
     "portrait portrait portrait talk talk talk"
     "portrait portrait portrait work work work"
-    "night night outdoors outdoors coast coast";
+    "night night weather weather coast coast";
   grid-template-columns: repeat(6, minmax(0, 1fr));
   grid-template-rows: minmax(0, 1.05fr) minmax(0, .8fr) minmax(0, 1fr);
   aspect-ratio: 1.15;
@@ -98,7 +98,7 @@ h1 { margin-bottom: .3em; font-size: clamp(1.55rem, 11.2cqi, 4.2rem); line-heigh
 .about-talk { grid-area: talk; }
 .about-work { grid-area: work; }
 .about-night { grid-area: night; }
-.about-outdoors { grid-area: outdoors; }
+.about-weather { grid-area: weather; }
 .about-coast { grid-area: coast; }
 .about-portrait img { object-position: center 42%; }
 .about-talk img { object-position: left 36%; }
@@ -108,7 +108,7 @@ h1 { margin-bottom: .3em; font-size: clamp(1.55rem, 11.2cqi, 4.2rem); line-heigh
   object-position: left 62%;
 }
 .about-night img { object-position: center 39%; }
-.about-outdoors img { object-position: center 42%; }
+.about-weather img { object-position: center 25%; }
 .about-coast img { object-position: center 50%; }
 #trabajos { border-top: 1px solid var(--rule); padding: clamp(36px, 4vw, 60px) 0 74px; }
 .section-head { justify-content: space-between; align-items: baseline; gap: 20px; margin-bottom: 28px; }
